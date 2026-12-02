@@ -1,0 +1,4 @@
+.terraform/
+*.tfstate*
+tofu-debug.log
+*-config
