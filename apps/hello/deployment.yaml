@@ -28,6 +28,6 @@ spec:
               memory: 128Mi
           readinessProbe:
             httpGet:
-              path: /
+              path: /nope
               port: 80
             initialDelaySeconds: 3
