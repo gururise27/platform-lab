@@ -5,7 +5,7 @@ metadata:
   labels:
     app: hello
 spec:
-  replicas: 3
+  replicas: three
   selector:
     matchLabels:
       app: hello
