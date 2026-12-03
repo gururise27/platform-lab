@@ -1,0 +1,25 @@
+alertmanager:
+  enabled: false
+
+grafana:
+  adminPassword: admin
+  resources:
+    requests:
+      memory: 128Mi
+    limits:
+      memory: 256Mi
+
+prometheus:
+  prometheusSpec:
+    retention: 2d
+    resources:
+      requests:
+        memory: 400Mi
+      limits:
+        memory: 800Mi
+
+kubeStateMetrics:
+  enabled: true
+
+nodeExporter:
+  enabled: false
